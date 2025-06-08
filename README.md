@@ -1,11 +1,10 @@
 - 👋 Helloo! I’m Natasha!
 - 🏜 Somewhere in Argentina
-- 💻 Frontend Developer
-- 🌱 ReactJs/NodeJs & VTEX IO
+- 💻 Frontend Developer - ReactJs/NodeJs & VTEX IO
 - 🐾 Coffee lover cat person
-- 💌 I'm [:unicorn: over here](https://linkedin.com/in/nataberger91)
+- 💌 Reach me [over here](https://linkedin.com/in/nataberger91)
 
-### Favs and learning 💞
+### Languajes and tools 💞
 **Coding**
 
  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
