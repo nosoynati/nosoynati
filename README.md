@@ -1,10 +1,8 @@
 - 👋 Helloo! I’m Natasha!
 - 🏜 Chaco, Argentina
-- 💻 Frontend Developer: JavaScript/TypeScript | React.Js | NodeJs + Express | Astro
-- 💻 Low-code: VTEX-IO
-- 💌 Get in touch [over here](https://linkedin.com/in/nataberger91)
+- 💻 Frontend Developer: JavaScript/TypeScript | React.js | Node.js + Express
+- 💌 Get in touch [📧](https://linkedin.com/in/nataberger91)
 
-### Languajes and tools 💞
 **Coding**
 
  ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
