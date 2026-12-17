@@ -1,5 +1,5 @@
 - 👋 Helloo! I’m Natasha!
-- 🏜 Chaco, Argentina
+- 📍 Argentina
 - 💻 Frontend Developer: JavaScript/TypeScript | React.js | Node.js + Express
 - 💌 Get in touch [📧](https://linkedin.com/in/nataberger91)
 
